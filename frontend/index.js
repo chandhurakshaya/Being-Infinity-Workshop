@@ -23,12 +23,10 @@ var music = document.getElementById("backgroundMusic");
 music.src = "audio1.mp3";
 music.load();
 
-// Try autoplay when webpage opens
 music.play().catch(function(error) {
     console.log("Autoplay blocked. Waiting for user interaction.");
 });
 
-// Start audio after the first interaction
 document.addEventListener("click", function() {
     if (curId === 0 && music.paused) {
         music.play();
@@ -46,15 +44,14 @@ function toggleUser() {
     userGender.innerHTML = user[curId].Gender;
     userImage.src = user[curId].image;
 
-    // Change GIF
+    
     document.body.style.backgroundImage =
         "url('" + user[curId].background + "')";
 
-    // Change audio
+    
     music.src = user[curId].music;
     music.load();
 
-    // Always try to play the selected audio
     music.play().catch(function(error) {
         console.log("Audio playback error:", error);
     });
@@ -82,7 +79,7 @@ function randomUser() {
         });
 }
 
-// Stop music when the user switches to another browser tab
+
 document.addEventListener("visibilitychange", function() {
     if (document.hidden) {
         music.pause();
