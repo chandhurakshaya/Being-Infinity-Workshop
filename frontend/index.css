@@ -2,7 +2,7 @@ h3{
     color: blue;
 }
 body{
-    background-color: lightgreen;
+    background-color: rgb(84, 200, 239);
 }
 .card{
     border-style: solid;
@@ -10,7 +10,7 @@ body{
     background-color: white;
     border-width: 2px;
     width: 350px;
-    height: 600px;
+    height: 650px;
     text-align: center;
     border-radius: 30px;
     overflow: hidden;
@@ -33,6 +33,7 @@ body{
 .card button{
     display: block;
     margin: 0 auto;
+    margin-bottom: 20px;
     background-color: rgb(84, 200, 239);
     color: black;
     width: 50%;
@@ -44,5 +45,5 @@ body{
     overflow: hidden;
 }
 button:hover{
-    background-color: rgb(0, 255, 255);
+    background-color: rgb(114, 246, 140);
 }
