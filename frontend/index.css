@@ -3,6 +3,7 @@ h3{
 }
 body{
     background-color: rgb(84, 200, 239);
+    margin: 0;
 }
 .card{
     border-style: solid;
@@ -46,4 +47,22 @@ body{
 }
 button:hover{
     background-color: rgb(114, 246, 140);
+}
+
+.navbar {
+    border :  2px solid black;
+    text-align: center;
+    padding: 15px;
+    background-color: rgb(232, 241, 129);
+}
+.navbar a {
+    padding: 15px;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin: 0 15px;
+}
+.navbar a:hover {
+    background-color: rgb(114, 246, 140);
+    color: black;
 }
