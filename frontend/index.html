@@ -7,6 +7,10 @@
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
+    <header class="header">
+    <img src="logo.png" alt="Being Infinity Logo" class="logo">
+    <h1>Being-Infinity Workshop</h1>
+    </header>
     <div class="navbar">
         <a href="/" target="_blank">Home</a>
         <a href="ask-gemini.html" target="_blank">Ask Gemini</a>
@@ -16,14 +20,15 @@
         <a href="manage-users.html" target="_blank">Manage Users</a>
     </div>
     <!-- <h1>Hello, World!</h1> -->
-     <div class="card">
+    <div class="card">
         <img src = "john.png" alt = "User Image" id = "image">
         <h3 id = "name">John Doe</h3>
         <p id="gender"><b>Male</b></p>
         <button onClick="toggleUser()">Toggle User</button><br>
         <button onClick="randomUser()">Random User</button> 
-     </div>
+    </div>
 
+    <audio id="backgroundMusic" loop preload="auto"></audio>
     <script src="index.js"></script>
 </body>
 </html>
