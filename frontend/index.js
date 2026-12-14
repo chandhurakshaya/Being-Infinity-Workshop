@@ -98,7 +98,6 @@ function introduceUser(name, gender) {
     var message =
         "Hello everyone! " +
         "I am " + name + ". " +
-        "I am " + gender + ". " +
         "Welcome to Being Infinity Workshop! " +
         "I am happy to be here with you. " +
         "Let's learn, build and grow together!";
